@@ -1,0 +1,5 @@
+{
+  "name": "taiwan-wording",
+  "version": "1.0.0",
+  "description": "Make Chinese text read as if a person in Taiwan wrote it: Mainland terms, Simplified leftovers, punctuation and stiff AI phrasing, without touching what is already right."
+}

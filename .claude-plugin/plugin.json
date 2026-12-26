@@ -1,0 +1,22 @@
+{
+  "name": "taiwan-wording",
+  "version": "1.0.0",
+  "description": "Make Chinese text read as if a person in Taiwan wrote it: Mainland terms, Simplified leftovers, punctuation and stiff AI phrasing, without touching what is already right.",
+  "author": {
+    "name": "shiangchian",
+    "url": "https://github.com/shiangchian"
+  },
+  "homepage": "https://github.com/shiangchian/taiwan-wording",
+  "repository": "https://github.com/shiangchian/taiwan-wording",
+  "license": "MIT",
+  "keywords": [
+    "zh-tw",
+    "taiwan",
+    "traditional-chinese",
+    "localization",
+    "proofreading",
+    "writing",
+    "chinese"
+  ],
+  "displayName": "Taiwan Wording"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "taiwan-wording",
+  "interface": {
+    "displayName": "Taiwan Wording"
+  },
+  "plugins": [
+    {
+      "name": "taiwan-wording",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Writing"
+    }
+  ]
+}

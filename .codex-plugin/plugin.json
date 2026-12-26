@@ -1,0 +1,43 @@
+{
+  "name": "taiwan-wording",
+  "version": "1.0.0",
+  "description": "Make Chinese text read as if a person in Taiwan wrote it: Mainland terms, Simplified leftovers, punctuation and stiff AI phrasing, without touching what is already right.",
+  "author": {
+    "name": "shiangchian",
+    "url": "https://github.com/shiangchian"
+  },
+  "homepage": "https://github.com/shiangchian/taiwan-wording",
+  "repository": "https://github.com/shiangchian/taiwan-wording",
+  "license": "MIT",
+  "keywords": [
+    "zh-tw",
+    "taiwan",
+    "traditional-chinese",
+    "localization",
+    "proofreading",
+    "writing",
+    "chinese"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Taiwan Wording",
+    "shortDescription": "Chinese text that sounds like Taiwan",
+    "longDescription": "Checks Chinese text against more than 500 terms with the cases where a word is right in Taiwan after all, finds Simplified characters and conversion leftovers, fixes punctuation, and rewrites phrasing that sounds machine-made.",
+    "developerName": "shiangchian",
+    "category": "Writing",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/shiangchian/taiwan-wording",
+    "privacyPolicyURL": "https://github.com/shiangchian/taiwan-wording/blob/main/PRIVACY.md",
+    "defaultPrompt": [
+      "把這篇改成台灣人的說法，不要像 AI 寫的。",
+      "檢查這段文字有沒有中國用語。",
+      "Localize this Simplified Chinese text for readers in Taiwan."
+    ],
+    "brandColor": "#1c6e5a",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
